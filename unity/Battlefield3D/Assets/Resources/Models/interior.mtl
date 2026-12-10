@@ -1,0 +1,4 @@
+newmtl Plaster
+Kd 0.75 0.70 0.62
+newmtl Concrete
+Kd 0.55 0.54 0.50

@@ -1,0 +1,331 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e2aecc936f04e84a8f80dc6155a02aa, type: 3}
+  m_Name: TownMapLayout
+  m_EditorClassIdentifier: Assembly-CSharp::TownMapLayout
+  buildings:
+  - prefab: 0
+    position: {x: 148, y: 0, z: 152}
+    yaw: 90
+  - prefab: 0
+    position: {x: 202, y: 0, z: 152}
+    yaw: 180
+  - prefab: 0
+    position: {x: 202, y: 0, z: 98}
+    yaw: 270
+  - prefab: 0
+    position: {x: 148, y: 0, z: 98}
+    yaw: 0
+  - prefab: 1
+    position: {x: 127, y: 0, z: 152}
+    yaw: 0
+  - prefab: 1
+    position: {x: 224, y: 0, z: 152}
+    yaw: 0
+  - prefab: 1
+    position: {x: 127, y: 0, z: 98}
+    yaw: 0
+  - prefab: 1
+    position: {x: 224, y: 0, z: 98}
+    yaw: 0
+  - prefab: 2
+    position: {x: 125, y: 0, z: 172}
+    yaw: 0
+  - prefab: 2
+    position: {x: 210, y: 0, z: 174}
+    yaw: 180
+  - prefab: 2
+    position: {x: 125, y: 0, z: 83}
+    yaw: 0
+  - prefab: 2
+    position: {x: 210, y: 0, z: 83}
+    yaw: 180
+  - prefab: 3
+    position: {x: 96, y: 0, z: 128}
+    yaw: 90
+  - prefab: 3
+    position: {x: 254, y: 0, z: 128}
+    yaw: 90
+  - prefab: 2
+    position: {x: 96, y: 0, z: 108}
+    yaw: 0
+  - prefab: 3
+    position: {x: 254, y: 0, z: 108}
+    yaw: 0
+  - prefab: 2
+    position: {x: 18, y: 0, z: 104}
+    yaw: 0
+  - prefab: 3
+    position: {x: 18, y: 0, z: 132}
+    yaw: 90
+  - prefab: 2
+    position: {x: 18, y: 0, z: 160}
+    yaw: 0
+  - prefab: 5
+    position: {x: 18, y: 0, z: 186}
+    yaw: 0
+  - prefab: 2
+    position: {x: 46, y: 0, z: 100}
+    yaw: 90
+  - prefab: 3
+    position: {x: 46, y: 0, z: 130}
+    yaw: 0
+  - prefab: 2
+    position: {x: 46, y: 0, z: 158}
+    yaw: 180
+  - prefab: 3
+    position: {x: 46, y: 0, z: 186}
+    yaw: 0
+  - prefab: 2
+    position: {x: 80, y: 0, z: 108}
+    yaw: 0
+  - prefab: 3
+    position: {x: 80, y: 0, z: 138}
+    yaw: 90
+  - prefab: 2
+    position: {x: 80, y: 0, z: 166}
+    yaw: 0
+  - prefab: 5
+    position: {x: 80, y: 0, z: 190}
+    yaw: 90
+  - prefab: 2
+    position: {x: 36, y: 0, z: 16}
+    yaw: 0
+  - prefab: 5
+    position: {x: 54, y: 0, z: 16}
+    yaw: 90
+  - prefab: 3
+    position: {x: 78, y: 0, z: 16}
+    yaw: 0
+  - prefab: 2
+    position: {x: 108, y: 0, z: 16}
+    yaw: 0
+  - prefab: 3
+    position: {x: 148, y: 0, z: 18}
+    yaw: 180
+  - prefab: 2
+    position: {x: 196, y: 0, z: 16}
+    yaw: 0
+  - prefab: 5
+    position: {x: 196, y: 0, z: 38}
+    yaw: 0
+  - prefab: 2
+    position: {x: 236, y: 0, z: 16}
+    yaw: 90
+  - prefab: 3
+    position: {x: 270, y: 0, z: 18}
+    yaw: 0
+  - prefab: 2
+    position: {x: 70, y: 0, z: 40}
+    yaw: 180
+  - prefab: 4
+    position: {x: 286, y: 0, z: 162}
+    yaw: 0
+  - prefab: 4
+    position: {x: 318, y: 0, z: 162}
+    yaw: 0
+  - prefab: 4
+    position: {x: 286, y: 0, z: 118}
+    yaw: 90
+  - prefab: 4
+    position: {x: 322, y: 0, z: 124}
+    yaw: 0
+  - prefab: 6
+    position: {x: 150, y: 7, z: 238}
+    yaw: 0
+  - prefab: 3
+    position: {x: 128, y: 0, z: 176}
+    yaw: 0
+  - prefab: 3
+    position: {x: 214, y: 0, z: 172}
+    yaw: 180
+  roads:
+  - a: {x: 0, y: 0.04, z: 72}
+    b: {x: 350, y: 0.04, z: 72}
+    width: 12
+    dirt: 0
+  - a: {x: 100, y: 0.04, z: 125}
+    b: {x: 250, y: 0.04, z: 125}
+    width: 10
+    dirt: 0
+  - a: {x: 175, y: 0.04, z: 16}
+    b: {x: 175, y: 0.04, z: 188}
+    width: 12
+    dirt: 0
+  - a: {x: 108, y: 0.04, z: 72}
+    b: {x: 108, y: 0.04, z: 176}
+    width: 8
+    dirt: 0
+  - a: {x: 242, y: 0.04, z: 72}
+    b: {x: 242, y: 0.04, z: 176}
+    width: 10
+    dirt: 0
+  - a: {x: 116, y: 0.04, z: 188}
+    b: {x: 230, y: 0.04, z: 188}
+    width: 10
+    dirt: 0
+  - a: {x: 242, y: 0.04, z: 176}
+    b: {x: 196, y: 0.04, z: 204}
+    width: 10
+    dirt: 0
+  - a: {x: 28, y: 0.04, z: 82}
+    b: {x: 28, y: 0.04, z: 192}
+    width: 4
+    dirt: 1
+  - a: {x: 62, y: 0.04, z: 82}
+    b: {x: 62, y: 0.04, z: 192}
+    width: 4
+    dirt: 1
+  - a: {x: 16, y: 0.04, z: 118}
+    b: {x: 100, y: 0.04, z: 118}
+    width: 4
+    dirt: 1
+  - a: {x: 16, y: 0.04, z: 156}
+    b: {x: 100, y: 0.04, z: 156}
+    width: 4
+    dirt: 1
+  - a: {x: 20, y: 0.04, z: 28}
+    b: {x: 270, y: 0.04, z: 28}
+    width: 4
+    dirt: 1
+  - a: {x: 48, y: 0.04, z: 8}
+    b: {x: 48, y: 0.04, z: 58}
+    width: 3.5
+    dirt: 1
+  - a: {x: 128, y: 0.04, z: 8}
+    b: {x: 128, y: 0.04, z: 58}
+    width: 3.5
+    dirt: 1
+  - a: {x: 214, y: 0.04, z: 8}
+    b: {x: 214, y: 0.04, z: 58}
+    width: 3.5
+    dirt: 1
+  - a: {x: 300, y: 0.04, z: 192}
+    b: {x: 300, y: 0.04, z: 240}
+    width: 3.5
+    dirt: 1
+  - a: {x: 220, y: 0.04, z: 214}
+    b: {x: 340, y: 0.04, z: 214}
+    width: 3.5
+    dirt: 1
+  walls:
+  - x0: 10
+    z0: 92
+    x1: 24
+    z1: 176
+    y: 0
+    gate: E
+  - x0: 34
+    z0: 92
+    x1: 58
+    z1: 176
+    y: 0
+    gate: W
+  - x0: 20
+    z0: 8
+    x1: 44
+    z1: 46
+    y: 0
+    gate: N
+  - x0: 60
+    z0: 8
+    x1: 120
+    z1: 46
+    y: 0
+    gate: N
+  - x0: 190
+    z0: 8
+    x1: 248
+    z1: 44
+    y: 0
+    gate: N
+  - x0: 252
+    z0: 96
+    x1: 342
+    z1: 192
+    y: 0
+    gate: W
+  - x0: 112
+    z0: 230
+    x1: 198
+    z1: 249
+    y: 7
+    gate: S
+  trees:
+  - position: {x: 12, y: 0, z: 210}
+    scale: 0.85
+  - position: {x: 18, y: 0, z: 230}
+    scale: 0.97
+  - position: {x: 36, y: 0, z: 60}
+    scale: 1.09
+  - position: {x: 70, y: 0, z: 8}
+    scale: 0.85
+  - position: {x: 140, y: 0, z: 210}
+    scale: 0.97
+  - position: {x: 188, y: 0, z: 248}
+    scale: 1.09
+  - position: {x: 230, y: 0, z: 200}
+    scale: 0.85
+  - position: {x: 260, y: 0, z: 60}
+    scale: 0.97
+  - position: {x: 310, y: 0, z: 220}
+    scale: 1.09
+  - position: {x: 338, y: 0, z: 180}
+    scale: 0.85
+  - position: {x: 8, y: 0, z: 20}
+    scale: 1.1
+  - position: {x: 8, y: 0, z: 48}
+    scale: 0.9
+  - position: {x: 8, y: 0, z: 200}
+    scale: 1.2
+  - position: {x: 8, y: 0, z: 240}
+    scale: 1
+  - position: {x: 40, y: 0, z: 220}
+    scale: 1.15
+  - position: {x: 40, y: 0, z: 242}
+    scale: 0.8
+  - position: {x: 80, y: 0, z: 230}
+    scale: 1
+  - position: {x: 80, y: 0, z: 248}
+    scale: 0.9
+  - position: {x: 118, y: 0, z: 248}
+    scale: 0.85
+  - position: {x: 188, y: 0, z: 220}
+    scale: 1
+  - position: {x: 210, y: 0, z: 230}
+    scale: 0.9
+  - position: {x: 220, y: 0, z: 248}
+    scale: 1.1
+  - position: {x: 260, y: 0, z: 240}
+    scale: 0.95
+  - position: {x: 280, y: 0, z: 248}
+    scale: 1.05
+  - position: {x: 340, y: 0, z: 40}
+    scale: 1.1
+  - position: {x: 340, y: 0, z: 80}
+    scale: 0.85
+  - position: {x: 348, y: 0, z: 140}
+    scale: 1
+  - position: {x: 20, y: 0, z: 70}
+    scale: 0.8
+  - position: {x: 330, y: 0, z: 20}
+    scale: 1.15
+  - position: {x: 300, y: 0, z: 30}
+    scale: 0.9
+  - position: {x: 160, y: 0, z: 248}
+    scale: 0.75
+  - position: {x: 100, y: 0, z: 60}
+    scale: 0.85
+  - position: {x: 250, y: 0, z: 60}
+    scale: 0.9
+  playerPosition: {x: 175, y: 0.15, z: 50}
+  playerYaw: 0

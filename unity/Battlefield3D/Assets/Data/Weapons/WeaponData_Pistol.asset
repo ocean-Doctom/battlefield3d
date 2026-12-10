@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c53249964b02db48876b9121b6cff34, type: 3}
+  m_Name: WeaponData_Pistol
+  m_EditorClassIdentifier: Assembly-CSharp::Battlefield3D.Combat.WeaponData
+  weaponId: m416
+  weaponName: "UZI \u6218\u672F\u526F\u6B66\u5668"
+  weaponClass: 0
+  ammoType: 1
+  fireMode: 1
+  weaponPrefab: {fileID: 1925931316338953821, guid: 7cf8602e61c040e4b8c3941f6950993e, type: 3}
+  supportsScope: 1
+  supportsMuzzle: 1
+  supportsGrip: 1
+  supportsMagazine: 1
+  fireRateRpm: 480
+  damage: 22
+  range: 160
+  magazineSize: 15
+  reserveAmmo: 90
+  reloadTime: 1.4
+  recoilPitch: 0.26
+  recoilYaw: 0.18
+  recoilKickback: 0.011
+  firstShotRecoilMultiplier: 1.1
+  adsRecoilMultiplier: 0.75
+  maxRecoilPitch: 3
+  recoilReturnSpeed: 20
+  recoilSnappiness: 26
+  hipSpreadAngle: 1.8
+  adsSpreadAngle: 0.4
+  adsFov: 62
+  adsTransitionSpeed: 12
+  hipLocalPosition: {x: 0.22, y: -0.2, z: 0.42}
+  tppLocalPosition: {x: 0, y: 0, z: 0}
+  tppLocalEuler: {x: 0, y: 0, z: 0}

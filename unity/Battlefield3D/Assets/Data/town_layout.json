@@ -1,0 +1,2504 @@
+{
+  "meta": {
+    "mapName": "Pochinki_Island_Whitebox",
+    "unit": "meters",
+    "coordinateSystem": "Unity_LeftHanded_X_East_Z_North_Y_Up",
+    "islandSize": {
+      "width": 550.0,
+      "depth": 450.0
+    },
+    "townBounds": {
+      "width": 360.0,
+      "depth": 260.0
+    },
+    "elevation": {
+      "seaLevelY": 0.0,
+      "townBaseY": 1.5,
+      "churchHillY": 9.0,
+      "seabedMinY": -4.0
+    },
+    "playerSpawn": {
+      "x": 0.0,
+      "y": 1.5,
+      "z": -108.0,
+      "rotY": 0.0
+    }
+  },
+  "roads": [
+    {
+      "id": "R_Main_EW_South",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        -185.0,
+        -45.0
+      ],
+      "end": [
+        185.0,
+        -45.0
+      ]
+    },
+    {
+      "id": "R_Main_EW_Mid",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        -72.0,
+        -6.0
+      ],
+      "end": [
+        72.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "R_Main_EW_North",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        -72.0,
+        38.0
+      ],
+      "end": [
+        34.0,
+        38.0
+      ]
+    },
+    {
+      "id": "R_Main_NS_Center",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        0.0,
+        -45.0
+      ],
+      "end": [
+        0.0,
+        38.0
+      ]
+    },
+    {
+      "id": "R_Main_NS_South",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        0.0,
+        -45.0
+      ],
+      "end": [
+        22.0,
+        -125.0
+      ]
+    },
+    {
+      "id": "R_Ring_West",
+      "type": "secondary_asphalt",
+      "width": 7.0,
+      "start": [
+        -72.0,
+        -45.0
+      ],
+      "end": [
+        -72.0,
+        38.0
+      ]
+    },
+    {
+      "id": "R_Ring_East",
+      "type": "secondary_asphalt",
+      "width": 7.0,
+      "start": [
+        72.0,
+        -45.0
+      ],
+      "end": [
+        72.0,
+        26.0
+      ]
+    },
+    {
+      "id": "R_Diag_NW",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        -72.0,
+        38.0
+      ],
+      "end": [
+        -128.0,
+        120.0
+      ]
+    },
+    {
+      "id": "R_Diag_NE",
+      "type": "main_asphalt",
+      "width": 8.0,
+      "start": [
+        34.0,
+        38.0
+      ],
+      "end": [
+        138.0,
+        118.0
+      ]
+    },
+    {
+      "id": "R_East_Link",
+      "type": "secondary_asphalt",
+      "width": 7.0,
+      "start": [
+        72.0,
+        26.0
+      ],
+      "end": [
+        52.0,
+        52.0
+      ]
+    },
+    {
+      "id": "R_Church_Ramp",
+      "type": "hill_ramp",
+      "width": 7.0,
+      "start": [
+        -6.0,
+        38.0
+      ],
+      "end": [
+        -16.0,
+        84.0
+      ]
+    },
+    {
+      "id": "R_West_Alley_1",
+      "type": "alley_dirt",
+      "width": 2.8,
+      "start": [
+        -156.0,
+        22.0
+      ],
+      "end": [
+        -82.0,
+        56.0
+      ]
+    },
+    {
+      "id": "R_West_Alley_2",
+      "type": "alley_dirt",
+      "width": 2.8,
+      "start": [
+        -156.0,
+        -8.0
+      ],
+      "end": [
+        -76.0,
+        29.0
+      ]
+    },
+    {
+      "id": "R_West_Alley_3",
+      "type": "alley_dirt",
+      "width": 2.8,
+      "start": [
+        -146.0,
+        -30.0
+      ],
+      "end": [
+        -76.0,
+        -4.0
+      ]
+    },
+    {
+      "id": "R_West_Alley_Cross1",
+      "type": "alley_dirt",
+      "width": 2.6,
+      "start": [
+        -140.0,
+        28.0
+      ],
+      "end": [
+        -120.0,
+        -42.0
+      ]
+    },
+    {
+      "id": "R_West_Alley_Cross2",
+      "type": "alley_dirt",
+      "width": 2.6,
+      "start": [
+        -106.0,
+        44.0
+      ],
+      "end": [
+        -86.0,
+        -42.0
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "B01",
+      "zone": "North_Church_Hill",
+      "grid": "C1",
+      "prefab": "Church_Landmark",
+      "pos": [
+        -16.0,
+        9.0,
+        99.85
+      ],
+      "rotY": 0,
+      "size": [
+        30.0,
+        11.0,
+        19.0
+      ]
+    },
+    {
+      "id": "B02",
+      "zone": "North_Church_Hill",
+      "grid": "C2",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -69.52,
+        1.5,
+        58.33
+      ],
+      "rotY": 34,
+      "size": [
+        12.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B03",
+      "zone": "North_Church_Hill",
+      "grid": "B2",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -80.83,
+        1.5,
+        74.16
+      ],
+      "rotY": 34,
+      "size": [
+        11.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B04",
+      "zone": "North_Church_Hill",
+      "grid": "D2",
+      "prefab": "House_1F_Small",
+      "pos": [
+        18.0,
+        1.5,
+        50.15
+      ],
+      "rotY": -18,
+      "size": [
+        9.5,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B05",
+      "zone": "North_Church_Hill",
+      "grid": "D2",
+      "prefab": "House_1F_Small",
+      "pos": [
+        32.0,
+        1.5,
+        56.0
+      ],
+      "rotY": -35,
+      "size": [
+        9.5,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B06",
+      "zone": "North_Church_Hill",
+      "grid": "E2",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        46.0,
+        1.5,
+        66.0
+      ],
+      "rotY": -35,
+      "size": [
+        11.0,
+        10.5,
+        8.0
+      ]
+    },
+    {
+      "id": "B07",
+      "zone": "North_Church_Hill",
+      "grid": "E2",
+      "prefab": "Garage_Small",
+      "pos": [
+        58.0,
+        1.5,
+        75.0
+      ],
+      "rotY": -35,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B08",
+      "zone": "North_Church_Hill",
+      "grid": "E2",
+      "prefab": "House_1F_Small",
+      "pos": [
+        69.0,
+        1.5,
+        83.0
+      ],
+      "rotY": -35,
+      "size": [
+        8.5,
+        3.5,
+        6.5
+      ]
+    },
+    {
+      "id": "B10",
+      "zone": "Center_NW",
+      "grid": "C2",
+      "prefab": "Apt_3F_LShape",
+      "pos": [
+        -58.69,
+        1.5,
+        23.65
+      ],
+      "rotY": 90,
+      "size": [
+        14.0,
+        10.5,
+        14.0
+      ]
+    },
+    {
+      "id": "B11",
+      "zone": "Center_NW",
+      "grid": "C2",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -45.69,
+        1.5,
+        27.85
+      ],
+      "rotY": 0,
+      "size": [
+        12.0,
+        7.0,
+        5.6
+      ]
+    },
+    {
+      "id": "B12",
+      "zone": "Center_NW",
+      "grid": "D2",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -34.19,
+        1.5,
+        26.65
+      ],
+      "rotY": 0,
+      "size": [
+        9.5,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B12b",
+      "zone": "Center_NW",
+      "grid": "D2",
+      "prefab": "Garage_Small",
+      "pos": [
+        -26.19,
+        1.5,
+        27.65
+      ],
+      "rotY": 90,
+      "size": [
+        6.0,
+        3.5,
+        5.0
+      ]
+    },
+    {
+      "id": "B13",
+      "zone": "Center_NW",
+      "grid": "D3",
+      "prefab": "Apt_3F_UShape",
+      "pos": [
+        -15.32,
+        1.5,
+        15.9
+      ],
+      "rotY": 180,
+      "size": [
+        14.4,
+        10.5,
+        28.311552
+      ]
+    },
+    {
+      "id": "B14",
+      "zone": "Center_NW",
+      "grid": "C3",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -59.0,
+        1.5,
+        5.1
+      ],
+      "rotY": 0,
+      "size": [
+        10.0,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B15",
+      "zone": "Center_NW",
+      "grid": "C3",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -41.0,
+        1.5,
+        5.1
+      ],
+      "rotY": 0,
+      "size": [
+        10.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B16",
+      "zone": "Center_NW",
+      "grid": "D3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -28.32,
+        1.5,
+        6.65
+      ],
+      "rotY": 0,
+      "size": [
+        10.0,
+        7.0,
+        10.6
+      ]
+    },
+    {
+      "id": "B17",
+      "zone": "Center_SW",
+      "grid": "C3",
+      "prefab": "House_2F_LShape",
+      "pos": [
+        -58.0,
+        1.5,
+        -20.35
+      ],
+      "rotY": 90,
+      "size": [
+        14.0,
+        7.0,
+        14.0
+      ]
+    },
+    {
+      "id": "B18",
+      "zone": "Center_SW",
+      "grid": "C3",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -42.1,
+        1.5,
+        -17.1
+      ],
+      "rotY": 0,
+      "size": [
+        9.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B19",
+      "zone": "Center_SW",
+      "grid": "D3",
+      "prefab": "Pavilion_2F_GFP",
+      "pos": [
+        -30.85,
+        1.5,
+        -18.15
+      ],
+      "rotY": 0,
+      "size": [
+        11.0,
+        7.0,
+        9.6
+      ]
+    },
+    {
+      "id": "B20",
+      "zone": "Center_SW",
+      "grid": "D3",
+      "prefab": "Apt_3F_UShape",
+      "pos": [
+        -16.32,
+        1.5,
+        -25.67
+      ],
+      "rotY": 180,
+      "size": [
+        16.2,
+        10.5,
+        23.645808230399997
+      ]
+    },
+    {
+      "id": "B21",
+      "zone": "Center_SW",
+      "grid": "C4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -61.2,
+        1.5,
+        -33.9
+      ],
+      "rotY": 0,
+      "size": [
+        9.0,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B22",
+      "zone": "Center_SW",
+      "grid": "C4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -51.45,
+        1.5,
+        -33.9
+      ],
+      "rotY": 0,
+      "size": [
+        8.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B22b",
+      "zone": "Center_SW",
+      "grid": "C4",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        -41.95,
+        1.5,
+        -33.9
+      ],
+      "rotY": 0,
+      "size": [
+        8.5,
+        10.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B23",
+      "zone": "Center_SW",
+      "grid": "D4",
+      "prefab": "Pavilion_2F_GFP",
+      "pos": [
+        -31.32,
+        1.5,
+        -32.85
+      ],
+      "rotY": 0,
+      "size": [
+        12.0,
+        7.0,
+        9.6
+      ]
+    },
+    {
+      "id": "B25",
+      "zone": "Center_NE",
+      "grid": "D3",
+      "prefab": "Shooting_2F_Hall",
+      "pos": [
+        15.32,
+        1.5,
+        15.9
+      ],
+      "rotY": 90,
+      "size": [
+        28.311552,
+        7.5,
+        14.4
+      ]
+    },
+    {
+      "id": "B26",
+      "zone": "Center_NE",
+      "grid": "E2",
+      "prefab": "Modern_2F",
+      "pos": [
+        31.1,
+        1.5,
+        24.53
+      ],
+      "rotY": -24,
+      "size": [
+        11.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B27",
+      "zone": "Center_NE",
+      "grid": "E2",
+      "prefab": "Modern_2F",
+      "pos": [
+        45.48,
+        1.5,
+        32.21
+      ],
+      "rotY": -35,
+      "size": [
+        11.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B28",
+      "zone": "Center_NE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        55.43,
+        1.5,
+        28.19
+      ],
+      "rotY": -35,
+      "size": [
+        10.5,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B29",
+      "zone": "Center_NE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        61.0,
+        1.5,
+        16.0
+      ],
+      "rotY": 90,
+      "size": [
+        11.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B30",
+      "zone": "Center_NE",
+      "grid": "D3",
+      "prefab": "Modern_2F",
+      "pos": [
+        28.32,
+        1.5,
+        6.65
+      ],
+      "rotY": 0,
+      "size": [
+        10.0,
+        7.0,
+        10.6
+      ]
+    },
+    {
+      "id": "B31",
+      "zone": "Center_NE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        39.82,
+        1.5,
+        5.6
+      ],
+      "rotY": 0,
+      "size": [
+        11.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B32",
+      "zone": "Center_NE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        55.0,
+        1.5,
+        5.1
+      ],
+      "rotY": 0,
+      "size": [
+        10.0,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B33",
+      "zone": "Center_NE",
+      "grid": "E3",
+      "prefab": "Garage_Small",
+      "pos": [
+        45.0,
+        1.5,
+        19.0
+      ],
+      "rotY": 0,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B34",
+      "zone": "Center_SE",
+      "grid": "D3",
+      "prefab": "Apt_3F_UShape",
+      "pos": [
+        16.3,
+        1.5,
+        -25.67
+      ],
+      "rotY": 0,
+      "size": [
+        16.2,
+        10.5,
+        23.645808230399997
+      ]
+    },
+    {
+      "id": "B35",
+      "zone": "Center_SE",
+      "grid": "D3",
+      "prefab": "Modern_2F",
+      "pos": [
+        30.31,
+        1.5,
+        -18.15
+      ],
+      "rotY": 0,
+      "size": [
+        10.0,
+        7.0,
+        9.6
+      ]
+    },
+    {
+      "id": "B36",
+      "zone": "Center_SE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        39.81,
+        1.5,
+        -17.1
+      ],
+      "rotY": 0,
+      "size": [
+        9.0,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B37",
+      "zone": "Center_SE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        52.0,
+        1.5,
+        -16.44
+      ],
+      "rotY": 0,
+      "size": [
+        7.338354278399999,
+        7.0,
+        6.1152952319999985
+      ]
+    },
+    {
+      "id": "B38",
+      "zone": "Center_SE",
+      "grid": "E3",
+      "prefab": "Modern_2F",
+      "pos": [
+        62.15,
+        1.5,
+        -18.1
+      ],
+      "rotY": 90,
+      "size": [
+        9.5,
+        7.0,
+        7.0
+      ]
+    },
+    {
+      "id": "B39",
+      "zone": "Center_SE",
+      "grid": "D4",
+      "prefab": "Modern_2F",
+      "pos": [
+        30.8,
+        1.5,
+        -32.85
+      ],
+      "rotY": 0,
+      "size": [
+        10.559999999999999,
+        7.0,
+        9.216
+      ]
+    },
+    {
+      "id": "B40b",
+      "zone": "Center_SE",
+      "grid": "E4",
+      "prefab": "Modern_2F",
+      "pos": [
+        40.05,
+        1.5,
+        -33.9
+      ],
+      "rotY": 0,
+      "size": [
+        7.5,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B40",
+      "zone": "Center_SE",
+      "grid": "E4",
+      "prefab": "Modern_2F",
+      "pos": [
+        48.5,
+        1.5,
+        -34.9
+      ],
+      "rotY": 0,
+      "size": [
+        7.0,
+        7.0,
+        5.6
+      ]
+    },
+    {
+      "id": "B41",
+      "zone": "Center_SE",
+      "grid": "E4",
+      "prefab": "House_2F_LShape",
+      "pos": [
+        51.31,
+        1.5,
+        -25.8
+      ],
+      "rotY": 270,
+      "size": [
+        12.6,
+        7.0,
+        12.6
+      ]
+    },
+    {
+      "id": "B42",
+      "zone": "West_Residential",
+      "grid": "B2",
+      "prefab": "Garage_Small",
+      "pos": [
+        -104.0,
+        1.5,
+        62.0
+      ],
+      "rotY": -28,
+      "size": [
+        7.0,
+        3.5,
+        5.5
+      ]
+    },
+    {
+      "id": "B43",
+      "zone": "West_Residential",
+      "grid": "B2",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        -97.0,
+        1.5,
+        52.0
+      ],
+      "rotY": -28,
+      "size": [
+        10.0,
+        10.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B44",
+      "zone": "West_Residential",
+      "grid": "B2",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -110.0,
+        1.5,
+        47.0
+      ],
+      "rotY": -28,
+      "size": [
+        8.5,
+        3.5,
+        6.5
+      ]
+    },
+    {
+      "id": "B45",
+      "zone": "West_Residential",
+      "grid": "B2",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        -124.0,
+        1.5,
+        39.0
+      ],
+      "rotY": -28,
+      "size": [
+        10.0,
+        10.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B46",
+      "zone": "West_Residential",
+      "grid": "A2",
+      "prefab": "Garage_Small",
+      "pos": [
+        -131.0,
+        1.5,
+        47.0
+      ],
+      "rotY": -28,
+      "size": [
+        7.5,
+        3.5,
+        4.8
+      ]
+    },
+    {
+      "id": "B46b",
+      "zone": "West_Residential",
+      "grid": "A2",
+      "prefab": "Garage_Small",
+      "pos": [
+        -141.0,
+        1.5,
+        41.0
+      ],
+      "rotY": -28,
+      "size": [
+        6.5,
+        3.5,
+        4.8
+      ]
+    },
+    {
+      "id": "B47",
+      "zone": "West_Residential",
+      "grid": "A2",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -144.0,
+        1.5,
+        29.0
+      ],
+      "rotY": -28,
+      "size": [
+        9.5,
+        7.0,
+        7.0
+      ]
+    },
+    {
+      "id": "B47b",
+      "zone": "West_Residential",
+      "grid": "A2",
+      "prefab": "Garage_Small",
+      "pos": [
+        -134.0,
+        1.5,
+        32.0
+      ],
+      "rotY": 62,
+      "size": [
+        6.0,
+        3.5,
+        4.2
+      ]
+    },
+    {
+      "id": "B48",
+      "zone": "West_Residential",
+      "grid": "B2",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -89.0,
+        1.5,
+        35.0
+      ],
+      "rotY": -28,
+      "size": [
+        9.0,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B49",
+      "zone": "West_Residential",
+      "grid": "B2",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -101.0,
+        1.5,
+        29.0
+      ],
+      "rotY": -28,
+      "size": [
+        9.0,
+        3.5,
+        6.8
+      ]
+    },
+    {
+      "id": "B50",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -115.0,
+        1.5,
+        22.0
+      ],
+      "rotY": -28,
+      "size": [
+        10.0,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B51",
+      "zone": "West_Residential",
+      "grid": "A3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -129.0,
+        1.5,
+        15.0
+      ],
+      "rotY": -28,
+      "size": [
+        10.0,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B52",
+      "zone": "West_Residential",
+      "grid": "A3",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -156.0,
+        1.5,
+        16.0
+      ],
+      "rotY": -28,
+      "size": [
+        9.0,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B53",
+      "zone": "West_Residential",
+      "grid": "A3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -155.0,
+        1.5,
+        1.0
+      ],
+      "rotY": -28,
+      "size": [
+        9.5,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B53b",
+      "zone": "West_Residential",
+      "grid": "A3",
+      "prefab": "Garage_Small",
+      "pos": [
+        -158.0,
+        1.5,
+        -10.0
+      ],
+      "rotY": -28,
+      "size": [
+        6.5,
+        3.5,
+        4.8
+      ]
+    },
+    {
+      "id": "B54",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -83.76,
+        1.5,
+        21.0
+      ],
+      "rotY": 62,
+      "size": [
+        9.5,
+        7.0,
+        7.2
+      ]
+    },
+    {
+      "id": "B55",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -94.0,
+        1.5,
+        13.0
+      ],
+      "rotY": -28,
+      "size": [
+        8.8,
+        3.5,
+        6.8
+      ]
+    },
+    {
+      "id": "B56",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -108.0,
+        1.5,
+        5.5
+      ],
+      "rotY": -28,
+      "size": [
+        9.5,
+        7.0,
+        7.2
+      ]
+    },
+    {
+      "id": "B57",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        -120.0,
+        1.5,
+        -4.5
+      ],
+      "rotY": -28,
+      "size": [
+        10.0,
+        10.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B58",
+      "zone": "West_Residential",
+      "grid": "A3",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -134.0,
+        1.5,
+        -6.5
+      ],
+      "rotY": -28,
+      "size": [
+        9.0,
+        3.5,
+        6.8
+      ]
+    },
+    {
+      "id": "B59",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -82.85,
+        1.5,
+        4.17
+      ],
+      "rotY": 0,
+      "size": [
+        9.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B59b",
+      "zone": "West_Residential",
+      "grid": "B3",
+      "prefab": "Garage_Small",
+      "pos": [
+        -80.6,
+        1.5,
+        12.5
+      ],
+      "rotY": 90,
+      "size": [
+        5.5,
+        3.5,
+        4.5
+      ]
+    },
+    {
+      "id": "B60",
+      "zone": "West_Residential",
+      "grid": "B4",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -82.85,
+        1.5,
+        -15.62
+      ],
+      "rotY": 0,
+      "size": [
+        9.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B61",
+      "zone": "West_Residential",
+      "grid": "B4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -96.0,
+        1.5,
+        -16.0
+      ],
+      "rotY": -28,
+      "size": [
+        8.8,
+        3.5,
+        6.8
+      ]
+    },
+    {
+      "id": "B62",
+      "zone": "West_Residential",
+      "grid": "B4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -94.0,
+        1.5,
+        -32.0
+      ],
+      "rotY": -20,
+      "size": [
+        9.0,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B62b",
+      "zone": "West_Residential",
+      "grid": "B4",
+      "prefab": "Garage_Small",
+      "pos": [
+        -84.0,
+        1.5,
+        -24.5
+      ],
+      "rotY": 0,
+      "size": [
+        6.5,
+        3.5,
+        4.5
+      ]
+    },
+    {
+      "id": "B63",
+      "zone": "West_Residential",
+      "grid": "B4",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        -112.0,
+        1.5,
+        -32.73
+      ],
+      "rotY": -15,
+      "size": [
+        10.0,
+        10.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B63b",
+      "zone": "West_Residential",
+      "grid": "B4",
+      "prefab": "Garage_Small",
+      "pos": [
+        -114.0,
+        1.5,
+        -22.5
+      ],
+      "rotY": -15,
+      "size": [
+        7.0,
+        3.5,
+        4.5
+      ]
+    },
+    {
+      "id": "B64",
+      "zone": "West_Residential",
+      "grid": "A4",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -128.0,
+        1.5,
+        -32.8
+      ],
+      "rotY": -15,
+      "size": [
+        9.5,
+        7.0,
+        7.5
+      ]
+    },
+    {
+      "id": "B64b",
+      "zone": "West_Residential",
+      "grid": "A4",
+      "prefab": "Garage_Small",
+      "pos": [
+        -127.0,
+        1.5,
+        -23.0
+      ],
+      "rotY": 75,
+      "size": [
+        6.5,
+        3.5,
+        4.5
+      ]
+    },
+    {
+      "id": "B65",
+      "zone": "West_Residential",
+      "grid": "A4",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -146.0,
+        1.5,
+        -20.0
+      ],
+      "rotY": -28,
+      "size": [
+        9.5,
+        7.0,
+        7.2
+      ]
+    },
+    {
+      "id": "B66",
+      "zone": "West_Residential",
+      "grid": "A4",
+      "prefab": "Garage_Small",
+      "pos": [
+        -144.0,
+        1.5,
+        -33.0
+      ],
+      "rotY": -15,
+      "size": [
+        7.5,
+        3.5,
+        5.5
+      ]
+    },
+    {
+      "id": "B67",
+      "zone": "East_Warehouse_Compound",
+      "grid": "E2",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        74.64,
+        1.5,
+        54.37
+      ],
+      "rotY": -35,
+      "size": [
+        11.5,
+        10.5,
+        8.5
+      ]
+    },
+    {
+      "id": "B68",
+      "zone": "East_Warehouse_Compound",
+      "grid": "E2",
+      "prefab": "Garage_Small",
+      "pos": [
+        86.9,
+        1.5,
+        55.63
+      ],
+      "rotY": -35,
+      "size": [
+        8.5,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B69",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F3",
+      "prefab": "Warehouse_Large",
+      "pos": [
+        94.0,
+        1.5,
+        18.0
+      ],
+      "rotY": 0,
+      "size": [
+        14.0,
+        6.8,
+        32.0
+      ]
+    },
+    {
+      "id": "B70",
+      "zone": "East_Warehouse_Compound",
+      "grid": "G3",
+      "prefab": "Warehouse_Large",
+      "pos": [
+        158.0,
+        1.5,
+        18.0
+      ],
+      "rotY": 0,
+      "size": [
+        14.0,
+        6.8,
+        32.0
+      ]
+    },
+    {
+      "id": "B71",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F3",
+      "prefab": "Warehouse_Large",
+      "pos": [
+        126.0,
+        1.5,
+        12.0
+      ],
+      "rotY": 90,
+      "size": [
+        12.0,
+        6.5,
+        28.0
+      ]
+    },
+    {
+      "id": "B72",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F3",
+      "prefab": "Warehouse_Large",
+      "pos": [
+        138.0,
+        1.5,
+        -18.0
+      ],
+      "rotY": 90,
+      "size": [
+        12.0,
+        6.5,
+        28.0
+      ]
+    },
+    {
+      "id": "B73",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F4",
+      "prefab": "Warehouse_Large",
+      "pos": [
+        96.0,
+        1.5,
+        -26.0
+      ],
+      "rotY": 90,
+      "size": [
+        10.5,
+        6.2,
+        22.0
+      ]
+    },
+    {
+      "id": "B74",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F2",
+      "prefab": "Garage_Small",
+      "pos": [
+        112.0,
+        1.5,
+        38.0
+      ],
+      "rotY": 0,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B75",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F2",
+      "prefab": "Garage_Small",
+      "pos": [
+        124.0,
+        1.5,
+        38.0
+      ],
+      "rotY": 0,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B76",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F2",
+      "prefab": "Garage_Small",
+      "pos": [
+        136.0,
+        1.5,
+        38.0
+      ],
+      "rotY": 0,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B77",
+      "zone": "East_Warehouse_Compound",
+      "grid": "F3",
+      "prefab": "Garage_Small",
+      "pos": [
+        84.0,
+        1.5,
+        -12.0
+      ],
+      "rotY": 90,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B78",
+      "zone": "South_Courtyard_West",
+      "grid": "B4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -94.0,
+        1.5,
+        -58.0
+      ],
+      "rotY": 0,
+      "size": [
+        9.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B79",
+      "zone": "South_Courtyard_West",
+      "grid": "B4",
+      "prefab": "Garage_Small",
+      "pos": [
+        -106.0,
+        1.5,
+        -76.0
+      ],
+      "rotY": 90,
+      "size": [
+        9.0,
+        3.5,
+        6.5
+      ]
+    },
+    {
+      "id": "B80",
+      "zone": "South_Courtyard_West",
+      "grid": "B5",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -102.0,
+        1.5,
+        -92.0
+      ],
+      "rotY": 0,
+      "size": [
+        9.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B81",
+      "zone": "South_Courtyard_West",
+      "grid": "C4",
+      "prefab": "Apt_3F_Rect",
+      "pos": [
+        -74.0,
+        1.5,
+        -58.0
+      ],
+      "rotY": 0,
+      "size": [
+        14.0,
+        10.5,
+        9.0
+      ]
+    },
+    {
+      "id": "B82",
+      "zone": "South_Courtyard_West",
+      "grid": "C4",
+      "prefab": "Pavilion_2F_GFP",
+      "pos": [
+        -56.0,
+        1.5,
+        -58.0
+      ],
+      "rotY": 0,
+      "size": [
+        11.5,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B83",
+      "zone": "South_Courtyard_West",
+      "grid": "C4",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -28.5,
+        1.5,
+        -55.55
+      ],
+      "rotY": 0,
+      "size": [
+        12.0,
+        7.0,
+        6.4
+      ]
+    },
+    {
+      "id": "B84",
+      "zone": "South_Courtyard_West",
+      "grid": "D4",
+      "prefab": "Apt_3F_LShape",
+      "pos": [
+        -15.0,
+        1.5,
+        -60.35
+      ],
+      "rotY": 180,
+      "size": [
+        15.0,
+        10.5,
+        16.0
+      ]
+    },
+    {
+      "id": "B85",
+      "zone": "South_Courtyard_West",
+      "grid": "C4",
+      "prefab": "Garage_Small",
+      "pos": [
+        -86.0,
+        1.5,
+        -74.0
+      ],
+      "rotY": 90,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B86",
+      "zone": "South_Courtyard_West",
+      "grid": "C5",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -74.0,
+        1.5,
+        -86.0
+      ],
+      "rotY": 0,
+      "size": [
+        11.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B87",
+      "zone": "South_Courtyard_West",
+      "grid": "C5",
+      "prefab": "Garage_Small",
+      "pos": [
+        -56.0,
+        1.5,
+        -84.0
+      ],
+      "rotY": 0,
+      "size": [
+        8.5,
+        3.5,
+        6.5
+      ]
+    },
+    {
+      "id": "B88",
+      "zone": "South_Courtyard_West",
+      "grid": "C5",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        -46.0,
+        1.5,
+        -96.0
+      ],
+      "rotY": 0,
+      "size": [
+        11.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "id": "B89",
+      "zone": "South_Courtyard_West",
+      "grid": "D5",
+      "prefab": "Garage_Small",
+      "pos": [
+        -28.0,
+        1.5,
+        -80.0
+      ],
+      "rotY": 90,
+      "size": [
+        7.5,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B90",
+      "zone": "South_Courtyard_West",
+      "grid": "D5",
+      "prefab": "House_1F_Small",
+      "pos": [
+        -20.0,
+        1.5,
+        -95.0
+      ],
+      "rotY": 0,
+      "size": [
+        9.0,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B91",
+      "zone": "South_Courtyard_East",
+      "grid": "D4",
+      "prefab": "Apt_3F_LShape",
+      "pos": [
+        21.76,
+        1.5,
+        -59.82
+      ],
+      "rotY": 90,
+      "size": [
+        15.0,
+        10.5,
+        16.0
+      ]
+    },
+    {
+      "id": "B92",
+      "zone": "South_Courtyard_East",
+      "grid": "D4",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        35.26,
+        1.5,
+        -55.55
+      ],
+      "rotY": 0,
+      "size": [
+        11.0,
+        7.0,
+        6.4
+      ]
+    },
+    {
+      "id": "B93",
+      "zone": "South_Courtyard_East",
+      "grid": "E4",
+      "prefab": "Pavilion_2F_GFP",
+      "pos": [
+        62.0,
+        1.5,
+        -60.0
+      ],
+      "rotY": 0,
+      "size": [
+        12.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B94",
+      "zone": "South_Courtyard_East",
+      "grid": "E4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        78.0,
+        1.5,
+        -60.0
+      ],
+      "rotY": 0,
+      "size": [
+        9.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B95",
+      "zone": "South_Courtyard_East",
+      "grid": "D4",
+      "prefab": "House_1F_Small",
+      "pos": [
+        22.18,
+        1.5,
+        -79.95
+      ],
+      "rotY": -20,
+      "size": [
+        9.0,
+        3.5,
+        7.0
+      ]
+    },
+    {
+      "id": "B96",
+      "zone": "South_Courtyard_East",
+      "grid": "D4",
+      "prefab": "Garage_Small",
+      "pos": [
+        38.0,
+        1.5,
+        -76.0
+      ],
+      "rotY": 0,
+      "size": [
+        8.0,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B97",
+      "zone": "South_Courtyard_East",
+      "grid": "E4",
+      "prefab": "Garage_Small",
+      "pos": [
+        52.0,
+        1.5,
+        -76.0
+      ],
+      "rotY": 0,
+      "size": [
+        8.0,
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "id": "B98",
+      "zone": "South_Courtyard_East",
+      "grid": "E5",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        38.0,
+        1.5,
+        -96.0
+      ],
+      "rotY": -18,
+      "size": [
+        12.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B99",
+      "zone": "South_Courtyard_East",
+      "grid": "E5",
+      "prefab": "House_2F_Standard",
+      "pos": [
+        56.0,
+        1.5,
+        -96.0
+      ],
+      "rotY": -18,
+      "size": [
+        12.0,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "id": "B100",
+      "zone": "South_Courtyard_East",
+      "grid": "E5",
+      "prefab": "House_1F_Small",
+      "pos": [
+        74.0,
+        1.5,
+        -94.0
+      ],
+      "rotY": -18,
+      "size": [
+        9.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "B101",
+      "zone": "South_Courtyard_East",
+      "grid": "E5",
+      "prefab": "Garage_Small",
+      "pos": [
+        44.0,
+        1.5,
+        -110.0
+      ],
+      "rotY": -18,
+      "size": [
+        8.0,
+        3.5,
+        6.0
+      ]
+    }
+  ],
+  "courtyardWalls": [
+    {
+      "id": "W_Church_Hill",
+      "center": [
+        -14.0,
+        9.0,
+        98.0
+      ],
+      "size": [
+        68.0,
+        34.0
+      ],
+      "height": 1.6,
+      "rotY": 0,
+      "gateSide": "South",
+      "gateWidth": 6.5
+    },
+    {
+      "id": "W_East_Warehouse",
+      "center": [
+        126.0,
+        1.5,
+        6.0
+      ],
+      "size": [
+        92.0,
+        86.0
+      ],
+      "height": 1.8,
+      "rotY": 0,
+      "gateSide": "South",
+      "gateWidth": 8.0
+    },
+    {
+      "id": "W_West_NW1",
+      "center": [
+        -104.0,
+        1.5,
+        54.0
+      ],
+      "size": [
+        26.0,
+        22.0
+      ],
+      "height": 1.4,
+      "rotY": -28,
+      "gateSide": "South",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_NW2",
+      "center": [
+        -134.0,
+        1.5,
+        37.0
+      ],
+      "size": [
+        34.0,
+        22.0
+      ],
+      "height": 1.4,
+      "rotY": -28,
+      "gateSide": "South",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_MidW",
+      "center": [
+        -155.0,
+        1.5,
+        4.0
+      ],
+      "size": [
+        20.0,
+        36.0
+      ],
+      "height": 1.4,
+      "rotY": -20,
+      "gateSide": "East",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_MidC",
+      "center": [
+        -120.0,
+        1.5,
+        9.0
+      ],
+      "size": [
+        36.0,
+        34.0
+      ],
+      "height": 1.4,
+      "rotY": -28,
+      "gateSide": "North",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_MidE",
+      "center": [
+        -91.0,
+        1.5,
+        22.0
+      ],
+      "size": [
+        28.0,
+        28.0
+      ],
+      "height": 1.4,
+      "rotY": -28,
+      "gateSide": "West",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_SW",
+      "center": [
+        -145.0,
+        1.5,
+        -26.0
+      ],
+      "size": [
+        22.0,
+        24.0
+      ],
+      "height": 1.4,
+      "rotY": -20,
+      "gateSide": "North",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_SC",
+      "center": [
+        -120.0,
+        1.5,
+        -29.0
+      ],
+      "size": [
+        32.0,
+        22.0
+      ],
+      "height": 1.4,
+      "rotY": -15,
+      "gateSide": "North",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_West_SE",
+      "center": [
+        -89.0,
+        1.5,
+        -24.0
+      ],
+      "size": [
+        26.0,
+        26.0
+      ],
+      "height": 1.4,
+      "rotY": -15,
+      "gateSide": "North",
+      "gateWidth": 3.0
+    },
+    {
+      "id": "W_South_West1",
+      "center": [
+        -102.0,
+        1.5,
+        -77.0
+      ],
+      "size": [
+        26.0,
+        50.0
+      ],
+      "height": 1.6,
+      "rotY": 0,
+      "gateSide": "North",
+      "gateWidth": 3.5
+    },
+    {
+      "id": "W_South_West2",
+      "center": [
+        -60.0,
+        1.5,
+        -78.0
+      ],
+      "size": [
+        56.0,
+        52.0
+      ],
+      "height": 1.6,
+      "rotY": 0,
+      "gateSide": "South",
+      "gateWidth": 3.5
+    },
+    {
+      "id": "W_South_West3",
+      "center": [
+        -19.0,
+        1.5,
+        -78.0
+      ],
+      "size": [
+        24.0,
+        52.0
+      ],
+      "height": 1.6,
+      "rotY": 0,
+      "gateSide": "East",
+      "gateWidth": 3.5
+    },
+    {
+      "id": "W_South_East1",
+      "center": [
+        48.0,
+        1.5,
+        -69.0
+      ],
+      "size": [
+        78.0,
+        34.0
+      ],
+      "height": 1.6,
+      "rotY": 0,
+      "gateSide": "North",
+      "gateWidth": 4.0
+    },
+    {
+      "id": "W_South_East2",
+      "center": [
+        55.0,
+        1.5,
+        -101.0
+      ],
+      "size": [
+        58.0,
+        28.0
+      ],
+      "height": 1.6,
+      "rotY": 0,
+      "gateSide": "West",
+      "gateWidth": 4.0
+    }
+  ],
+  "coverProps": [
+    {
+      "type": "Container",
+      "pos": [
+        126.0,
+        1.5,
+        -2.0
+      ],
+      "rotY": 90,
+      "size": [
+        2.5,
+        2.6,
+        6.0
+      ]
+    },
+    {
+      "type": "Container",
+      "pos": [
+        132.0,
+        1.5,
+        -2.0
+      ],
+      "rotY": 90,
+      "size": [
+        2.5,
+        2.6,
+        6.0
+      ]
+    },
+    {
+      "type": "Container",
+      "pos": [
+        112.0,
+        1.5,
+        22.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.5,
+        2.6,
+        6.0
+      ]
+    },
+    {
+      "type": "Sandbag",
+      "pos": [
+        -8.0,
+        1.5,
+        -40.0
+      ],
+      "rotY": 0,
+      "size": [
+        3.5,
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "type": "Sandbag",
+      "pos": [
+        8.0,
+        1.5,
+        -50.0
+      ],
+      "rotY": 180,
+      "size": [
+        3.5,
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "type": "Sandbag",
+      "pos": [
+        8.0,
+        1.5,
+        -1.0
+      ],
+      "rotY": 90,
+      "size": [
+        3.5,
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "type": "Tree",
+      "pos": [
+        -38.0,
+        8.5,
+        86.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "type": "Tree",
+      "pos": [
+        -38.0,
+        8.5,
+        110.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "type": "Tree",
+      "pos": [
+        12.0,
+        8.5,
+        84.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "type": "Tree",
+      "pos": [
+        12.0,
+        8.5,
+        112.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "type": "Tree",
+      "pos": [
+        -160.0,
+        1.5,
+        -85.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "type": "Tree",
+      "pos": [
+        162.0,
+        1.5,
+        72.0
+      ],
+      "rotY": 0,
+      "size": [
+        2.0,
+        6.0,
+        2.0
+      ]
+    }
+  ]
+}

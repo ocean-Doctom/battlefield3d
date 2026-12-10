@@ -1,0 +1,41 @@
+# Unity generated
+unity/Battlefield3D/Library/
+unity/Battlefield3D/Temp/
+unity/Battlefield3D/Obj/
+unity/Battlefield3D/Logs/
+unity/Battlefield3D/UserSettings/
+unity/Battlefield3D/MemoryCaptures/
+unity/Battlefield3D/Build/
+unity/Battlefield3D/Builds/
+unity/Battlefield3D/.utmp/
+unity/Battlefield3D/*.apk
+unity/Battlefield3D/*.aab
+unity/Battlefield3D/*.csproj
+unity/Battlefield3D/*.sln
+unity/Battlefield3D/*.user
+unity/Battlefield3D/*.pidb
+unity/Battlefield3D/*.booproj
+unity/Battlefield3D/*.svd
+unity/Battlefield3D/*.pdb
+unity/Battlefield3D/*.mdb
+unity/Battlefield3D/*.opendb
+unity/Battlefield3D/*.VC.db
+
+# Local toolchains and scratch downloads
+tools/jdk-17/
+tools/android-ndk-r27c/
+_asset_tmp/
+
+# Secrets
+.env
+.env.*
+credentials.json
+*.pfx
+*.snk
+
+# OS / IDE
+.vs/
+.idea/
+*.suo
+Thumbs.db
+Desktop.ini
